@@ -1,0 +1,365 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Dicyclic groups; subset counts; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Extending Neetu, Shetty and Shankar's order-twelve counts
+(2025, \cite[Lemma~3.1 and the following paragraph]{NSS}), we show that for
+Mandal and Neetu's Question~6.3 (\cite[Section~6, p.~18]{MN},
+arXiv:2602.09073v1), the first size with an odd count in the dicyclic
+group of order $4n$ is $2^{r+2}$ when $n=2^r q$ with $q>1$ odd.
+At that size only the balanced count is odd. For $n$ a power of two,
+all three counts are even at every proper nonempty size.
+The proof reduces the three parities to an odd-rotation dihedral group.
+The earlier order-twelve counts already answer Questions~6.1--6.3 negatively.
+For fixed size $m$, MSTD subsets eventually outnumber MDTS subsets
+exactly for $2\leq m\leq5$, and the MSTD count grows without bound.
+\end{abstract}
+
+\section{The question and the criterion}
+For a finite group $G$ and a subset $A\subseteq G$, put
+\[
+ A^2=\{xy:x,y\in A\},\qquad AA^{-1}=\{xy^{-1}:x,y\in A\}.
+\]
+Thus $AA^{-1}$ is the right quotient set. Write $S_G(m)$, $D_G(m)$
+and $B_G(m)$ for the numbers of distinct $m$-element subsets $A$ satisfying,
+respectively, $|A^2|>|AA^{-1}|$, $|A^2|<|AA^{-1}|$ and
+$|A^2|=|AA^{-1}|$. These are the MSTD, MDTS and balanced subsets in
+the terminology of \cite{MN,NSS}. Counts are over all subsets, not
+equivalence classes or selected subset types. Trichotomy gives
+\begin{equation}\label{eq:partition}
+ S_G(m)+D_G(m)+B_G(m)=\binom{|G|}{m}.
+\end{equation}
+For $n\geq1$, use the presentation and order convention of \cite{MN}:
+\[
+ \operatorname{Dic}_{4n}
+ =\langle a,b\mid a^{2n}=1,\ b^2=a^n,\ b^{-1}ab=a^{-1}\rangle,
+ \qquad |\operatorname{Dic}_{4n}|=4n.
+\]
+Its elements are $a^i b^\epsilon$, where $0\leq i<2n$ and
+$\epsilon\in\{0,1\}$; its central involution is $a^n$.
+
+Mandal and Neetu's Question~6.3 asks whether all three counts are even
+for every $n\geq3$ and $2\leq m\leq2n$. The following criterion separates
+the parameters where this holds from those where it fails.
+
+\begin{theorem}\label{thm:criterion}
+Fix $n\geq3$ and put $G=\operatorname{Dic}_{4n}$. The following are equivalent:
+\begin{enumerate}
+\item $S_G(m)$, $D_G(m)$ and $B_G(m)$ are all even for every
+$2\leq m\leq2n$;
+\item $n$ is a power of two.
+\end{enumerate}
+If $n=2^r q$ with $q>1$ odd, the least positive size with any odd count
+is $m=2^{r+2}$. It lies in the allowed range, and the residue triple
+$(S_G(m),D_G(m),B_G(m))$ modulo $2$ is $(0,0,1)$.
+\end{theorem}
+
+The finite-group comparison problem has been studied by Miller and
+Vissuet \cite{MV}. For the particular obstruction here, the relevant
+earlier numerical result is \cite[Lemma~3.1]{NSS}, not a new enumeration:
+it gives $S_{\operatorname{Dic}_{12}}(4)=126$, and the next paragraph
+gives $D_{\operatorname{Dic}_{12}}(4)=228$. Together with
+\eqref{eq:partition} these yield $B_{\operatorname{Dic}_{12}}(4)=141$.
+Theorem~\ref{thm:criterion} identifies the first failure and its
+comparison class for every parameter where a failure occurs in the stated range.
+
+\section{Central quotients and divisibility}
+\begin{lemma}\label{lem:quotient}
+Let $G$ be a finite group, let $p$ be prime, and let $C\leq Z(G)$ have
+order $p$. For each $T\in\{S,D,B\}$ and $0\leq m\leq|G|$,
+\[
+ T_G(m)\equiv
+ \begin{cases}
+  0&\text{if }p\nmid m,\\
+  T_{G/C}(m/p)&\text{if }p\mid m
+ \end{cases}\pmod p.
+\]
+\end{lemma}
+\begin{proof}
+Act on $m$-subsets by $A\mapsto cA$ for $c\in C$.
+Centrality implies
+\[
+ (cA)^2=c^2A^2,\qquad (cA)(cA)^{-1}=AA^{-1}.
+\]
+Multiplication by $c^2$ is a bijection, so this action preserves each
+comparison class. Every orbit has size $1$ or $p$; consequently the
+size of a class is congruent modulo $p$ to its number of fixed subsets.
+
+A fixed subset is a union of $C$-cosets. There are no such subsets
+unless $p\mid m$. When $p\mid m$, writing $\pi:G\to G/C$ for the
+quotient map, the fixed subsets are precisely $A=\pi^{-1}(E)$ with
+$|E|=m/p$. For these subsets,
+\[
+ A^2=\pi^{-1}(E^2),\qquad
+ AA^{-1}=\pi^{-1}(EE^{-1}).
+\]
+For example, if $\pi(g)=uv$ with $u,v\in E$, choose $x\in\pi^{-1}(u)$;
+then $x^{-1}g\in\pi^{-1}(v)$, giving the first equality.
+For the second, if $\pi(g)=uv^{-1}$, choose $y\in\pi^{-1}(v)$ and
+write $g=(gy)y^{-1}$ with $gy\in\pi^{-1}(u)$.
+Both cardinalities are therefore $p$ times their counterparts in
+$G/C$. The comparison class of $A$ is exactly that of $E$,
+which proves the congruence.
+\end{proof}
+
+\begin{proposition}\label{prop:pgroup}
+If $G$ is a finite group of order $p^d$, where $p$ is prime, then
+\[
+ p\mid S_G(m),\quad p\mid D_G(m),\quad p\mid B_G(m)
+ \qquad(0<m<|G|).
+\]
+\end{proposition}
+\begin{proof}
+Induct on $d$. For $d=0$ the size range is empty. If $d>0$, the
+class equation shows that $|Z(G)|$ is divisible by $p$: every
+noncentral conjugacy class has size a power of $p$ greater than one.
+Since the identity belongs to the center, the center has a nonidentity
+element $z$. Its order is $p^e$ for some $e\geq1$ by Lagrange's
+theorem, so $z^{p^{e-1}}$ generates a central subgroup $C$ of order $p$.
+
+If $p\nmid m$, apply Lemma~\ref{lem:quotient}. Otherwise that lemma
+reduces each count modulo $p$ to the corresponding count for $G/C$
+at size $m/p$. Here $0<m/p<|G/C|$, so the induction hypothesis
+makes each reduced count divisible by $p$ as well.
+\end{proof}
+
+\section{Reduction to a dihedral group}
+For any integer $k\geq1$, write $H_k$ for the dihedral group of order
+$2k$, the semidirect product of a cyclic group of order $k$ by a cyclic
+group of order two acting by inversion. Its generators $u,v$ satisfy
+$u^k=v^2=1$ and $vuv=u^{-1}$; its elements are $u^i$ and $u^iv$
+for $0\leq i<k$. In particular, $H_1$ is cyclic of order two.
+
+\begin{proposition}\label{prop:dihedral}
+Write $n=2^r q$ with $q$ odd, and let $G=\operatorname{Dic}_{4n}$.
+For $T\in\{S,D,B\}$ and $0\leq m\leq4n$,
+\[
+ T_G(m)\equiv
+ \begin{cases}
+  0 & \text{if } 2^{r+1}\nmid m,\\
+  T_{H_q}(m/2^{r+1}) & \text{if } 2^{r+1}\mid m
+ \end{cases}\pmod 2.
+\]
+\end{proposition}
+\begin{proof}
+The quotient of $G$ by $\langle a^n\rangle$ is $H_n$: the images of
+$a,b$ satisfy the defining relations, generate the quotient, and the
+quotient has order $2n$. For even $k$, the rotation $u^{k/2}$ in $H_k$
+is a central involution. Its quotient is $H_{k/2}$ by the same
+relations and order argument. Apply Lemma~\ref{lem:quotient} at each of
+these $r+1$ steps. Each step with even size halves the size; a step
+with odd size gives zero modulo two for each comparison class.
+\end{proof}
+
+\begin{lemma}\label{lem:pairs}
+For odd $q\geq1$, the triple of size-two counts in $H_q$ is
+\[
+ (S_{H_q}(2),D_{H_q}(2),B_{H_q}(2))=(q(q-1),0,q^2).
+\]
+\end{lemma}
+\begin{proof}
+For two distinct rotations, the product and right quotient sets both
+have size three: multiplication by two on rotation exponents modulo $q$
+is injective, and $i-j$ and $j-i$ are distinct for $i\ne j$.
+For two distinct reflections, all elements are their own inverses,
+so the sets are equal. These types contribute $2\binom q2$ balanced pairs.
+For a mixed pair $A=\{u^i,u^jv\}$, the right quotient set is
+$\{1,u^{i+j}v\}$, and the product set is
+$\{u^{2i},1,u^{j+i}v,u^{j-i}v\}$. It has size two when $i=0$ and
+size four otherwise. The mixed pairs therefore contribute $q$
+balanced pairs and $q(q-1)$ MSTD pairs, with no MDTS pair.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:criterion}]
+If $n$ is a power of two, $G$ is a $2$-group and
+Proposition~\ref{prop:pgroup} applies. Otherwise $q\geq3$, and
+$2\leq 2^{r+2}\leq2n$. Below $2^{r+2}$ the only positive multiple
+of $2^{r+1}$ is $2^{r+1}$ itself. Its reduced size is one, where
+every singleton is balanced and $|H_q|=2q$ is even. The other
+smaller sizes give zero by Proposition~\ref{prop:dihedral}.
+At $2^{r+2}$ the reduced size is two, and Lemma~\ref{lem:pairs}
+gives the residue triple $(0,0,1)$.
+\end{proof}
+
+\begin{corollary}\label{cor:odd}
+For every $n\geq1$ and every odd $m$ with $1\leq m\leq4n$,
+the three counts in $\operatorname{Dic}_{4n}$ are even.
+\end{corollary}
+\begin{proof}
+Apply Lemma~\ref{lem:quotient} to $C=\langle a^n\rangle$ and $p=2$.
+\end{proof}
+
+\section{The numerical instance and the companion questions}
+The smallest parameter permitted by Question~6.3 is $n=3$.
+At size four the published values in \cite[Lemma~3.1 and the following
+paragraph]{NSS}, also displayed in \cite[Tables~1--2]{MN}, give
+\[
+ \bigl(S_{\operatorname{Dic}_{12}}(4),
+ D_{\operatorname{Dic}_{12}}(4),B_{\operatorname{Dic}_{12}}(4)\bigr)
+ =(126,228,141),\qquad \binom{12}{4}=495.
+\]
+Thus it is the balanced count that is odd in this instance.
+The accompanying \texttt{verify.py} confirms the triple by forming the
+product and right quotient sets for every four-element subset of
+$\operatorname{Dic}_{12}$.
+
+The same published number $126$ answers the companion Questions~6.1
+and~6.2 in \cite[Section~6]{MN} negatively.
+In Question~6.1 take the fixed size $m=4$. The greatest common divisor
+over eligible $n\geq3$ divides its $n=3$ term $126$, which is not
+divisible by $4$. In Question~6.2 take $n=3$. The greatest common
+divisor over $m\geq2$ divides its $m=4$ term $126$, which is not
+divisible by $4n=12$. These are arithmetic consequences of the earlier
+count, rather than new MSTD counts.
+
+\section{The companion conjectures at fixed size}
+Conjecture~6.1 in \cite[Section~6, p.~18]{MN} predicts that
+$S_G(m)>D_G(m)$ for each fixed $m\geq2$ and all sufficiently large $n$.
+Conjecture~6.2 predicts that $S_G(m)>2^{m/2}$ eventually.
+For related comparisons, Ascoli et al.\ \cite[Theorem~1.8]{AC}
+treat fixed-size subsets of generalized dihedral groups, whereas Amit
+et al.\ \cite[Section~8]{Amit} distinguish the dicyclic case in the
+comparison across all subset sizes. Here $m$ is fixed in the dicyclic
+family.
+
+\begin{theorem}\label{thm:fixed}
+Fix an integer $m\geq3$, and let $G=\operatorname{Dic}_{4n}$.
+As $n\to\infty$,
+\begin{align*}
+ S_G(m)&=\left(m+\binom m2\right)\frac{(2n)^m}{m!}+O_m(n^{m-1}),\\
+ D_G(m)&=\left(\mathbf{1}_{m=3}+\sum_{h=4}^m\binom mh\right)
+                \frac{(2n)^m}{m!}+O_m(n^{m-1}).
+\end{align*}
+Here $\mathbf{1}_{m=3}$ is one for $m=3$ and zero otherwise;
+the sum is zero for $m=3$. The constants in the errors depend only on $m$.
+\end{theorem}
+\begin{proof}
+Write $A$ as $h$ rotations with exponent set $X$ and $k=m-h$ elements
+of the other coset with exponent set $Y$. All exponent expressions
+are taken modulo $2n$. The rotation exponents of the product and quotient
+sets, respectively, are
+\[
+ (X+X)\cup(Y-Y+n),\qquad (X-X)\cup(Y-Y).
+\]
+In the other coset, the respective exponent sets are
+$(X+Y)\cup(Y-X)$ and $(X+Y)\cup(X+Y+n)$.
+These formulas follow by multiplying the two normal forms using
+$b^2=a^n$ and $ba=a^{-1}b$.
+
+For fixed $h,k$, label the $m$ exponents temporarily. In each of the
+four unions, merge identical affine linear forms in the labelled
+exponents. Every collision among the remaining forms either has a
+nonzero variable coefficient of absolute value at most two in the
+equality, or differs only by the constant $n$ and is impossible.
+Fixing the other $m-1$ exponents leaves at most two solutions modulo
+$2n$ in the former case. The number of pairs of forms depends only on
+$m$, so at most $O_m(n^{m-1})$ subsets of this split have any such collision.
+
+For a mixed subset without these collisions, each other-coset part has
+size $2hk$. The rotation part of $A^2$ has size
+$\binom{h+1}{2}+k(k-1)+1$, and that of $AA^{-1}$ has size
+$h(h-1)+k(k-1)+1$: the two difference families share the diagonal
+exponent zero. Thus $|A^2|-|AA^{-1}|=h(3-h)/2$. For $h=0$ the
+two rotation sets are translates and the other-coset parts are empty,
+so the subset is balanced. For $h=m$ with no collisions, the
+difference is $\binom{m+1}{2}-[m(m-1)+1]=-(m-1)(m-2)/2<0$.
+There are $\binom{2n}{h}\binom{2n}{k}$ subsets with split $(h,k)$,
+whose leading term is $\binom mh(2n)^m/m!$. Sum over the two positive
+splits $h=1,2$ and the negative splits $h\geq4$ together with the pure
+rotation split at $m=3$.
+\end{proof}
+
+\begin{corollary}\label{cor:dominance}
+For each fixed $m\geq2$ and all sufficiently large $n$, one has
+$S_G(m)>D_G(m)$ if $2\leq m\leq5$, and $S_G(m)<D_G(m)$ if $m\geq6$.
+Also $S_G(m)>2^{m/2}$ eventually for each fixed $m\geq2$.
+\end{corollary}
+\begin{proof}
+For $m=2$, Theorem~1.4 of \cite{MN} gives $D_G(2)=0$ and
+$S_G(2)=4n(n-2)$ for even $n$, $4n(n-1)$ for odd $n$.
+For $m=3,4,5,6$, the respective leading coefficient pairs in
+Theorem~\ref{thm:fixed}, in units of $(2n)^m/m!$, are
+$(6,1),(10,1),(15,6),(21,22)$. For $m\geq7$,
+$\binom m4/\binom m2=(m-2)(m-3)/12\geq5/3$, whereas
+$(m+\binom m2)/\binom m2=1+2/(m-1)\leq4/3$.
+In every case the MSTD count grows without bound for fixed $m$.
+\end{proof}
+Thus size six disproves Conjecture~6.1, and Conjecture~6.2 holds.
+
+\paragraph{Mathematical coverage.}
+The written proofs establish the central-quotient congruence,
+$p$-group divisibility, the dihedral reduction, the first-failure theorem
+and the fixed-size asymptotic formulas and inequalities.
+Finite calculations give the exact order-twelve triple and check selected
+cases of the quotient formula, dihedral pair count and split classification.
+The pinned Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S3/FiniteGroups/SubsetProducts/DicyclicSubsetParityRefutation.lean}{\texttt{DicyclicSubsetParityRefutation.result}}
+proves the negation of the universal conjunction in Question~6.3,
+using the odd total $\binom{12}{4}=495$.
+Its scope is that negation, rather than the exact triple or
+the parameter and asymptotic theorems.
+
+\begin{thebibliography}{9}
+\bibitem{MN}
+S.~Mandal and Neetu,
+\emph{Exact and Asymptotic Counts of MSTD, MDTS, and Balanced Sets
+in Dicyclic Groups}, arXiv:2602.09073v1 (2026), Section~6,
+Questions~6.1--6.3; Tables~1--2.
+\url{https://arxiv.org/abs/2602.09073v1}.
+
+\bibitem{NSS}
+Neetu, A.~Shetty and B.~R.~Shankar,
+\emph{A Note on Sumsets and Difference Sets in Groups of Order 12},
+Bol. Soc. Paran. Mat. (3s.) \textbf{43} (2025), no.~3, 1--12,
+Lemma~3.1 (p.~6) and the following paragraph (p.~7).
+\url{https://doi.org/10.5269/bspm.78446}.
+
+\bibitem{MV}
+S.~J.~Miller and K.~Vissuet,
+\emph{Most Subsets are Balanced in Finite Groups},
+in \emph{Combinatorial and Additive Number Theory},
+Springer Proceedings in Mathematics \& Statistics \textbf{101}
+(2014), 147--157; arXiv:1308.2344.
+\url{https://arxiv.org/abs/1308.2344}.
+
+\bibitem{AC}
+R.~Ascoli, J.~Cheigh, G.~Z.~Dantas e Moura, R.~Jeong, A.~Keisling,
+A.~Lilly, S.~J.~Miller, P.~Ngamlamai and M.~Phang,
+\emph{Sum and Difference Sets in Generalized Dihedral Groups},
+arXiv:2210.00669, Theorem~1.8.
+\url{https://arxiv.org/abs/2210.00669}.
+
+\bibitem{Amit}
+Y.~Amit, L.~Chen, C.~Housholder, J.~Im, J.~Khan, S.~J.~Miller,
+M.~Palomares and D.~Pradhan,
+\emph{Product and Quotient Set Dominance in Finite Groups},
+arXiv:2610.12912, Section~8.
+\url{https://arxiv.org/abs/2610.12912}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

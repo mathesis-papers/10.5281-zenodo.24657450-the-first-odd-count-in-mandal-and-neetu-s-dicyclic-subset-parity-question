@@ -1,0 +1,15 @@
+{
+  "id": "mandal-neetu-dicyclic-question-63-refutation",
+  "revision": 2,
+  "problem_ids": ["mandal-neetu-dicyclic-question-63-refutation"],
+  "topic": "First parity failure and fixed-size product-versus-right-quotient asymptotics in dicyclic groups",
+  "title": "The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "Extending Neetu, Shetty and Shankar's order-twelve counts (2025, Lemma 3.1 and the following paragraph), we show that for Mandal and Neetu's Question 6.3 (Section 6, p. 18, arXiv:2602.09073v1), the first size with an odd count in the dicyclic group of order 4n is 2^(r+2) when n=2^r q with q>1 odd. At that size only the balanced count is odd. For n a power of two, all three counts are even at every proper nonempty size. The proof reduces the three parities to an odd-rotation dihedral group. The earlier order-twelve counts already answer Questions 6.1–6.3 negatively. For fixed size m, MSTD subsets eventually outnumber MDTS subsets exactly for 2≤m≤5, and the MSTD count grows without bound.",
+  "summary": "Central quotients give the exact first parity failure and identify its odd class. Fixed-size asymptotic formulas disprove Conjecture 6.1 from size six onward and prove Conjecture 6.2 for every fixed size.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S3/FiniteGroups/SubsetProducts/DicyclicSubsetParityRefutation.lean"
+}
