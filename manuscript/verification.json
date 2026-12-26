@@ -416,7 +416,7 @@
       "size_divisor": 4
     }
   },
-  "mathematical_scope": "Exact finite enumeration, binomial parity and selected comparison gaps; the general parity and fixed-size asymptotic statements have written proofs in note.tex.",
+  "mathematical_scope": "Exact finite enumeration of MSTD, MDTS and balanced subsets, binomial parity and selected comparison gaps. The general parity and fixed-size asymptotic statements have written proofs in note.tex.",
   "odd_dihedral_pair_counts": {
     "1": [
       0,

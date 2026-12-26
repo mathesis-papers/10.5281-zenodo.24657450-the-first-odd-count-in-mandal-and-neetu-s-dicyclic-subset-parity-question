@@ -1,5 +1,5 @@
 {
-  "doi": "10.5281/zenodo.24657451",
+  "doi": null,
   "reading": {
     "en": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/en/",
     "zh": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/zh/"
@@ -8,7 +8,7 @@
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/",
   "slides": [],
-  "version": 2,
+  "version": 5,
   "visualizations": [],
   "work": "mandal-neetu-dicyclic-question-63-refutation"
 }

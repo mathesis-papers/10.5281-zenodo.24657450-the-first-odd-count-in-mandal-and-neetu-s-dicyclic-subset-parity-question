@@ -1,3 +1,10 @@
+"""Finite checks for Ma and Zhang, version 2, §§1–5 (doi:10.5281/zenodo.24657451).
+
+The normal forms follow Mandal and Neetu, arXiv:2602.09073v1, pp. 2–3.
+For the size-two split see Ascoli et al., arXiv:2210.00669v1, p. 17.
+For the order-twelve reference counts see doi:10.5269/bspm.78446, pp. 6–7.
+Run with Python 3.9 or later and assertions enabled.
+"""
 import itertools
 import json
 import math
@@ -149,6 +156,8 @@ def check_split_classification():
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError("Enable Python assertions to check the identities.")
     dicyclic = {}
     quotient_congruences = {}
     iterated_congruences = {}
@@ -207,7 +216,7 @@ def main():
         'dicyclic_12_size_4_total': 495,
         'question_6_1_remainder_mod_4': 2,
         'question_6_2_remainder_mod_12': 6,
-        'mathematical_scope': 'Exact finite enumeration, binomial parity and selected comparison gaps; the general parity and fixed-size asymptotic statements have written proofs in note.tex.',
+        'mathematical_scope': 'Exact finite enumeration of MSTD, MDTS and balanced subsets, binomial parity and selected comparison gaps. The general parity and fixed-size asymptotic statements have written proofs in note.tex.',
     }
     print(json.dumps(output, indent=2, sort_keys=True))
 

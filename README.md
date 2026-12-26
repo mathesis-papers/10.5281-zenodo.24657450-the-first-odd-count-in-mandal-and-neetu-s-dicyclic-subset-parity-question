@@ -1,19 +1,17 @@
-# The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar
+# The first odd count in Mandal and Neetu's dicyclic Question 6.3 (An extension of the counts of Neetu, Shetty and Shankar)
 
 **Authors:** Haobo Ma, Wenlin Zhang
 
-Extending Neetu, Shetty and Shankar's order-twelve counts (2025, Lemma 3.1 and the following paragraph), we show that for Mandal and Neetu's Question 6.3 (Section 6, p. 18, arXiv:2602.09073v1), the first size with an odd count in the dicyclic group of order 4n is 2^(r+2) when n=2^r q with q>1 odd. At that size only the balanced count is odd. For n a power of two, all three counts are even at every proper nonempty size. The proof reduces the three parities to an odd-rotation dihedral group. The earlier order-twelve counts already answer Questions 6.1–6.3 negatively. For fixed size m, MSTD subsets eventually outnumber MDTS subsets exactly for 2≤m≤5, and the MSTD count grows without bound.
+The order-twelve counts of Neetu, Shetty and Shankar (2025, Lemma 3.1 and the following paragraph, pp. 6–7) give a negative answer to Mandal and Neetu’s Question 6.3 (arXiv:2602.09073v1, §6, p. 18). We give the central quotient proof of the criterion in Ma and Zhang (2026, version 2, Theorem 1). In the dicyclic group of order 4n with n ≥ 3, the MSTD, MDTS and balanced counts are all even at every size from 2 to 2n exactly when n is a power of two. If n = 2^r q with q > 1 odd, the first failure occurs at size 2^(r+2), where only the balanced count is odd. For fixed m ≥ 2, the formulas in version 2 show that MSTD subsets eventually outnumber MDTS subsets exactly when 2 ≤ m ≤ 5.
 
 - PDF: [frozen public file](paper.pdf)
-- DOI: [https://doi.org/10.5281/zenodo.24657451](https://doi.org/10.5281/zenodo.24657451)
-- Concept DOI: [https://doi.org/10.5281/zenodo.24657450](https://doi.org/10.5281/zenodo.24657450)
 - License: CC-BY-4.0
-- Version: 2
-- Mathesis record: [mandal-neetu-dicyclic-question-63-refutation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mandal-neetu-dicyclic-question-63-refutation?version=2)
+- Version: 5
+- Mathesis record: [mandal-neetu-dicyclic-question-63-refutation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mandal-neetu-dicyclic-question-63-refutation?version=5)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The first odd count in Mandal and Neetu's dicyclic subset parity question: extending Neetu, Shetty and Shankar. Mathesis, version 2. https://doi.org/10.5281/zenodo.24657451
+Haobo Ma, Wenlin Zhang (2026). The first odd count in Mandal and Neetu's dicyclic Question 6.3 (An extension of the counts of Neetu, Shetty and Shankar). Mathesis, version 5. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mandal-neetu-dicyclic-question-63-refutation?version=5
 
 ## Statement progress
 

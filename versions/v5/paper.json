@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 94942,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8b76d4adc45c4b15c34a97ff62058d555f68d12c1afd0599a9ab5a2c45f5cb41",
+      "sha256": "8b76d4adc45c4b15c34a97ff62058d555f68d12c1afd0599a9ab5a2c45f5cb41"
+    },
+    "source": {
+      "bytes": 15943,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "a05b1af07dbb32892f6684c15bd38f88958b873601adbfa6c1fb675ec0019d21",
+      "sha256": "a05b1af07dbb32892f6684c15bd38f88958b873601adbfa6c1fb675ec0019d21"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The order-twelve counts of Neetu, Shetty and Shankar (2025, Lemma 3.1 and the following paragraph, pp. 6–7) give a negative answer to Mandal and Neetu’s Question 6.3 (arXiv:2602.09073v1, §6, p. 18). We give the central quotient proof of the criterion in Ma and Zhang (2026, version 2, Theorem 1). In the dicyclic group of order 4n with n ≥ 3, the MSTD, MDTS and balanced counts are all even at every size from 2 to 2n exactly when n is a power of two. If n = 2^r q with q > 1 odd, the first failure occurs at size 2^(r+2), where only the balanced count is odd. For fixed m ≥ 2, the formulas in version 2 show that MSTD subsets eventually outnumber MDTS subsets exactly when 2 ≤ m ≤ 5.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 5,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "3edfd529a05b4ce8bd3ac066904fe2c56ad0035c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S3/FiniteGroups/SubsetProducts/DicyclicSubsetParityRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 94942,
+      "sha256": "8b76d4adc45c4b15c34a97ff62058d555f68d12c1afd0599a9ab5a2c45f5cb41",
+      "url": "/api/v1/collected-papers/mandal-neetu-dicyclic-question-63-refutation/files/pdf?version=5"
+    },
+    "previous_version": "2",
+    "publication": "public",
+    "published_on": "2026-12-26T08:57:58.783956108Z",
+    "record": "mandal-neetu-dicyclic-question-63-refutation",
+    "repository_name": "10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question",
+    "source": {
+      "bytes": 15943,
+      "sha256": "a05b1af07dbb32892f6684c15bd38f88958b873601adbfa6c1fb675ec0019d21",
+      "url": "/api/v1/collected-papers/mandal-neetu-dicyclic-question-63-refutation/files/source?version=5"
+    },
+    "title": "The first odd count in Mandal and Neetu's dicyclic Question 6.3 (An extension of the counts of Neetu, Shetty and Shankar)",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": "2",
+        "published_on": "2026-12-26T08:57:58.783956108Z",
+        "revision": "5",
+        "version": 5,
+        "version_label": null
+      }
+    ],
+    "work": "mandal-neetu-dicyclic-question-63-refutation"
+  }
+}

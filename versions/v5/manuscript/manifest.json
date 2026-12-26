@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "members": [
+    {
+      "path": "note.tex",
+      "bytes": 21350,
+      "sha256": "36c29db899a66527f2246179d8b5c003dbeef0354445b0c6f4134774549cae26"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 1902,
+      "sha256": "8ff447a4770e599af0ea4c22141c2055fafdb653c9e86ac80440a6634ba03985"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3263,
+      "sha256": "7dc651b72ac02287f37656f7525ebf73a8f58252b4a6ac89932a91ee6fe021e0"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 10051,
+      "sha256": "4a28ad0ca77030a5090797095ac8bb439baa7e849b3e8de1f49fe54d01ff33a0"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 5710,
+      "sha256": "151db95ab002bfe89057f5505ef7ed3c75b30fd2eb43b21cc1bb13cdb072e522"
+    }
+  ]
+}
